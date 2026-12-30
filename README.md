@@ -1,12 +1,14 @@
 # X stock cashtag rankings
 
+> **Paused:** the last update is from 2026-11-26. The data below is history and is not refreshed.
+
 How often US-listed **stock and ETF** cashtags (e.g. `$NVDA`) were mentioned on [X](https://x.com) in a trailing **24-hour** window, plus which ones are **rising**. Everything comes straight from X: official recent post counts and a few post samples. No third-party "trending" lists are used.
 
 **Stocks/ETFs only** (no crypto coins). Rankings cover the **trailing 24 hours, refreshed once daily (~20:00 Berlin)** on `main` (since 2026-11-03 evening; 2026-11-02 to 2026-11-03 morning: trailing 12 hours, refreshed twice daily; 2026-10-08 to 2026-11-01: trailing 5 hours, refreshed every 5 hours). All timestamps in the data are UTC.
 
 **Latest:** [`data/latest.json`](data/latest.json) · **Today (every ticker seen this UTC day):** [`data/today.json`](data/today.json) · **Past days:** [`data/daily/`](data/daily/) · **History:** [`data/history/`](data/history/)
 
-Built by [Adanos Sentiment](https://adanos.org) (`@adanos_api`).
+Built by [Adanos Sentiment](https://adanos.com) (`@adanos_api`).
 
 > **Method change on 2026-10-17 (method v4, `query_mode: bare`): counts are no longer `$TICKER` cashtag counts.**
 > Since about 04:23 UTC on 2026-10-17 the free X tools strip the `$` from every query
